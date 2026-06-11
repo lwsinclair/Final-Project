@@ -1,0 +1,38 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.model3_train
+
+NOTE: Processing inline DATALINES (18 lines)
+
+NOTE: Read 18 rows from DATALINES.
+NOTE: Wrote work.model3_train (18 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC REG data=work.model3_train
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: OUTEST dataset work.reg_coeff written with 1 observations.
+NOTE: PROC PRINT data=work.reg_coeff
+
+NOTE: PROC PRINT completed: 1 observations printed, 13 variables
+NOTE: DATA predict3
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote predict3 (2 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=predict3
+
+NOTE: PROC PRINT completed: 2 observations printed, 7 variables
+NOTE: PROC SCORE data=predict3 score=work.reg_coeff
+
+NOTE: PROC SCORE created /tmp/work/work/a28346bf-00af-4893-90c0-0573e0278e17/scored.avro with 2 observations and 1 score variable(s).
+NOTE: PROC PRINT data=work.scored
+
+NOTE: PROC PRINT completed: 2 observations printed, 2 variables

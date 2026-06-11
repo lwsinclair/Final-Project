@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_prediction",
+  "source_file": "21.05.01 final_project_KParletteRGeller - Complete.sas",
+  "source_blob_sha": "49a5a93efabc9272c52e3d23a2ea6d0bb95f760b",
+  "source_commit": "25c52ff46a794c70aae2ce0253052a25157bcca9",
+  "tier": "mock_data",
+  "notes": "Part 5 prediction section from their final project. PROC REG with OUTEST + PROC SCORE replaces ods output/where residual is null (not yet supported). Produces revenue predictions for The Accountant and Fantastic Beasts and Where to Find Them using their model structure."
+}

@@ -1,0 +1,17 @@
+                                              Model 3 Parameter Estimates                                               
+
+  Obs  _MODEL_  _TYPE_             _DEPVAR_             _RMSE_         _RSQ_      _ADJRSQ_            INTERCEPT            RUNTIME2       BEST_PIC_NOM2       MPAA_RATINGS2  IMDB_NUM_VOTES       CRITICS_SCORE        TOP200_BOX2
+    1  MODEL1   PARMS   Domestic_Box_Office  92309928.98085845  0.8818826161  0.8174549521  -123348380.29936925  1827189.2562961632  -32625882.16878011  -31988500.15507289   411.379460193  -390436.3147361128  317432445.8911227
+
+                                                 Prediction Input Data                                                  
+
+  Obs  RUNTIME2  BEST_PIC_NOM2  MPAA_RATINGS2  IMDB_NUM_VOTES  CRITICS_SCORE  TOP200_BOX2                                                                     TITLE
+    1       128              0              3          266088             51            0  The_Accountant
+    2       130              0              2          416952             74            1  Fantastic_Beasts_and_Where_to_Find_Them
+
+                               Revenue Predictions - The Accountant and Fantastic Beasts                                
+
+  Obs                                                                     TITLE        MODEL1
+    1  The_Accountant                                                            $104,117,230
+    2  Fantastic_Beasts_and_Where_to_Find_Them                                   $510,274,870
+

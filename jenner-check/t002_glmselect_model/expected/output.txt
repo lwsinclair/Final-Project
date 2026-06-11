@@ -1,0 +1,113 @@
+The GLMSELECT Procedure
+
+
+Dependent Variable: DOMESTIC_BOX_OFFICE
+
+
+Number of Observations Used: 20
+
+                                                  Stepwise Selection Summary                                                  
+
+    Step    Action            Effect  Number Effects In  R-Square  Adj R-Sq       AIC       AICC       BIC       SBC      C(p)
+--------  --------  ----------------  -----------------  --------  --------  --------  ---------  --------  --------  --------
+       1   Removed     BEST_DIR_WIN2                 16    0.9644    0.8647  733.0991  1039.0991  879.0991  750.0266   16.0000
+       2   Removed  AUDIENCE_RATING2                 15    0.9644    0.8647  731.0991   912.4324  859.0991  747.0308   14.0000
+       3   Removed    THTR_REL_YEAR2                 14    0.9644    0.8647  729.0991   849.0991  839.0991  744.0351   12.0000
+       4   Removed     CRITICS_SCORE                 13    0.9620    0.8796  728.4082   812.4082  824.6741  742.3485   10.1353
+       5   Removed       IMDB_RATING                 12    0.9589    0.8885  727.9642   788.6309  811.7482  740.9087    8.3080
+       6   Removed   BEST_ACTOR_WIN2                 11    0.9572    0.8984  726.7647   771.3361  797.2515  738.7135    6.4023
+
+                          Parameter Estimates                           
+
+Parameter                  Estimate   Standard Error   t Value  Pr > |t|
+-----------------  ----------------  ---------------  --------  --------
+Intercept          -235078135.28981  170792496.95945     -1.38    0.2060
+THTR_REL_MONTH2        107822.95970      62325.18758      1.73    0.1219
+RUNTIME2              1816496.10981     924881.06579      1.96    0.0851
+BEST_PIC_NOM2       173461932.94526   75203601.41725      2.31    0.0500
+BEST_PIC_WIN2      -609168690.41571  104468063.06918     -5.83    0.0004
+MPAA_RATINGS2        49573350.09606   33082484.63379      1.50    0.1724
+CRITICS_RATING2     -37322952.13268   22238473.20825     -1.68    0.1318
+IMDB_NUM_VOTES            189.33895        129.91529      1.46    0.1831
+AUDIENCE_SCORE       -2502108.13086    1557682.48174     -1.61    0.1469
+TOP200_BOX2         372761190.80981   48805519.79591      7.64    <.0001
+BEST_ACTRESS_WIN2  -272567516.04470   96079364.23285     -2.84    0.0219
+THTR_REL_DAY2           70070.15026      21828.25526      3.21    0.0124
+
+R-Square            0.9572    Adj R-Sq            0.8984
+
+
+The GLMSELECT Procedure
+
+
+Dependent Variable: DOMESTIC_BOX_OFFICE
+
+
+Number of Observations Used: 20
+
+                                                 Stepwise Selection Summary                                                 
+
+    Step    Action           Effect  Number Effects In  R-Square  Adj R-Sq       AIC      AICC       BIC       SBC      C(p)
+--------  --------  ---------------  -----------------  --------  --------  --------  --------  --------  --------  --------
+       1   Removed    BEST_DIR_WIN2                 11    0.8903    0.7395  745.6049  790.1763  785.2784  757.5537   11.0000
+       2   Removed    MPAA_RATINGS2                 10    0.8902    0.7682  743.6249  776.6249  779.5425  754.5779    9.0070
+       3   Removed  THTR_REL_MONTH2                  9    0.8897    0.7904  741.7218  766.1663  773.7568  751.6792    7.0410
+       4   Removed  BEST_ACTOR_WIN2                  8    0.8888    0.8080  739.8688  757.8688  768.0007  748.8304    5.0930
+       5   Removed   AUDIENCE_SCORE                  7    0.8857    0.8190  738.4268  751.5177  762.2307  746.3926    3.2936
+       6   Removed    CRITICS_SCORE                  6    0.8825    0.8283  736.9728  746.3061  756.7623  743.9429    1.4955
+       7   Removed    BEST_PIC_NOM2                  5    0.8779    0.8343  735.7430  742.2045  751.6387  741.7174   -0.2102
+       8   Removed  CRITICS_RATING2                  4    0.8714    0.8371  734.7826  739.0683  747.0244  739.7613   -1.7946
+       9   Removed         RUNTIME2                  3    0.8650    0.8397  733.7523  736.4190  742.8331  737.7352   -3.3869
+
+                        Parameter Estimates                         
+
+Parameter               Estimate  Standard Error   t Value  Pr > |t|
+--------------  ----------------  --------------  --------  --------
+Intercept         10631813.19527  36293777.22467      0.29    0.7733
+BEST_PIC_WIN2   -490477574.98127  91122586.15825     -5.38    <.0001
+IMDB_NUM_VOTES         438.32170        89.13966      4.92    0.0002
+TOP200_BOX2      300904255.83526  39940768.33177      7.53    <.0001
+
+R-Square            0.8650    Adj R-Sq            0.8397
+
+
+The GLMSELECT Procedure
+
+
+Dependent Variable: DOMESTIC_BOX_OFFICE
+
+
+Number of Observations Used: 20
+
+                                                  Backward Selection Summary                                                  
+
+    Step    Action            Effect  Number Effects In  R-Square  Adj R-Sq       AIC       AICC       BIC       SBC      C(p)
+--------  --------  ----------------  -----------------  --------  --------  --------  ---------  --------  --------  --------
+       1   Removed     BEST_DIR_WIN2                 17    0.9654    0.8358  734.5143  1418.5143  698.5143  752.4375   17.0000
+       2   Removed  AUDIENCE_RATING2                 16    0.9654    0.8358  732.5143  1038.5143  658.5143  749.4418   15.0000
+       3   Removed    THTR_REL_YEAR2                 15    0.9654    0.8358  730.5143   911.8477  618.5143  746.4461   13.0000
+       4   Removed            GENRE2                 14    0.9644    0.8647  729.0991   849.0991  604.9446  744.0351   11.0297
+       5   Removed     CRITICS_SCORE                 13    0.9620    0.8796  728.4082   812.4082  620.6128  742.3485    9.0993
+       6   Removed       IMDB_RATING                 12    0.9589    0.8885  727.9642   788.6309  640.3184  740.9087    7.1883
+       7   Removed   BEST_ACTOR_WIN2                 11    0.9572    0.8984  726.7647   771.3361  632.5526  738.7135    5.2368
+
+                          Parameter Estimates                           
+
+Parameter                  Estimate   Standard Error   t Value  Pr > |t|
+-----------------  ----------------  ---------------  --------  --------
+Intercept          -235078135.28958  170792496.95948     -1.38    0.2060
+AUDIENCE_SCORE       -2502108.13087    1557682.48174     -1.61    0.1469
+THTR_REL_MONTH2        107822.95970      62325.18758      1.73    0.1219
+RUNTIME2              1816496.10981     924881.06579      1.96    0.0851
+BEST_PIC_NOM2       173461932.94529   75203601.41725      2.31    0.0500
+BEST_PIC_WIN2      -609168690.41570  104468063.06918     -5.83    0.0004
+TOP200_BOX2         372761190.80977   48805519.79591      7.64    <.0001
+MPAA_RATINGS2        49573350.09604   33082484.63379      1.50    0.1724
+IMDB_NUM_VOTES            189.33895        129.91529      1.46    0.1831
+THTR_REL_DAY2           70070.15026      21828.25526      3.21    0.0124
+BEST_ACTRESS_WIN2  -272567516.04476   96079364.23285     -2.84    0.0219
+CRITICS_RATING2     -37322952.13273   22238473.20826     -1.68    0.1318
+
+R-Square            0.9572    Adj R-Sq            0.8984
+
+

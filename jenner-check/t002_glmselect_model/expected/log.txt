@@ -1,0 +1,22 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.movie_join2
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote work.movie_join2 (20 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC GLMSELECT data=WORK.MOVIE_JOIN2
+
+NOTE: PROC GLMSELECT statement used.
+NOTE: PROC GLMSELECT data=WORK.MOVIE_JOIN2
+
+NOTE: PROC GLMSELECT statement used.
+NOTE: PROC GLMSELECT data=WORK.MOVIE_JOIN2
+
+NOTE: PROC GLMSELECT statement used.

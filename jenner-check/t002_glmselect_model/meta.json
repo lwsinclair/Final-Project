@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_glmselect_model",
+  "source_file": "21.05.01 final_project_KParletteRGeller - Complete.sas",
+  "source_blob_sha": "49a5a93efabc9272c52e3d23a2ea6d0bb95f760b",
+  "source_commit": "25c52ff46a794c70aae2ce0253052a25157bcca9",
+  "tier": "mock_data",
+  "notes": "GLMSELECT variable selection modeling section (Part 4). Binary encoding DATA step and PROC GLMSELECT stepwise/backward AIC selection models exercised with 20-row inline mock movie dataset. ODS RTF output removed."
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_eda_stats",
+  "source_file": "21.04.30 final_project_KParletteRGeller - Complete.sas",
+  "source_blob_sha": "74ec3da88875f77d5c4ade98499382e3b1f89250",
+  "source_commit": "25c52ff46a794c70aae2ce0253052a25157bcca9",
+  "tier": "mock_data",
+  "notes": "EDA section of MTH752 movie revenue analysis. PROC IMPORT paths rewritten to ./input/; external LIBNAME paths replaced with bundled CSVs (20 rows each); ODS RTF output removed; PROC REG, PROC FREQ, PROC MEANS exercised against mock 2019 movie data."
+}
